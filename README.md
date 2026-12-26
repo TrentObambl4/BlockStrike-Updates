@@ -1,11 +1,12 @@
 # Block Strike — обновления через интернет
 
-Бесплатный публичный канал обновлений для Block Strike 6.1.4.  
+Бесплатный публичный канал обновлений для Block Strike 6.1.5.  
 Radmin и локальный сервер не нужны.
 
 ## Скачать
 
 - [BlockStrikeLauncher.exe](https://github.com/TrentObambl4/BlockStrike-Updates/releases/latest/download/BlockStrikeLauncher.exe) — лаунчер (68 КБ)
+- [BlockStrikeMaster.exe](https://github.com/TrentObambl4/BlockStrike-Updates/releases/latest/download/BlockStrikeMaster.exe) — отдельный мастер публикации для владельца (нужен `gh auth login`)
 - [Все релизы](https://github.com/TrentObambl4/BlockStrike-Updates/releases/latest)
 - [manifest.json](https://github.com/TrentObambl4/BlockStrike-Updates/releases/latest/download/manifest.json)
 
@@ -29,7 +30,13 @@ Radmin и локальный сервер не нужны.
 
 | Версия | Что внутри |
 |---|---|
+| 6.1.5 | TNT Run (10 этажей, 7320 блоков), профили/скины вне папки игры, сохранение скинов сразу, отдельные BlockStrikeLauncher и BlockStrikeMaster. |
 | 6.1.4 | Photon Cloud онлайн, исправленные таб, AWP, BlockParty, анимации; лаунчер с обновлениями через интернет. |
+
+Скины и профили больше не лежат в папке игры: они перенесены в
+`%USERPROFILE%\AppData\LocalLow\Rexet Studio\Block Strike\Profiles`.
+Обновление и новая установка их не удаляют; старый профиль копируется
+автоматически при первом запуске.
 
 ## Проверка целостности
 
